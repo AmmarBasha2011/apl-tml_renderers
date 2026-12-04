@@ -1,0 +1,20 @@
+{
+  "name": "tml_renderers",
+  "package": "tml-renderers",
+  "version": "1.0.0",
+  "title": "مكتبة tml_renderers — مكتبة tml_renderers للغة APL للغة APL",
+  "description": "مكتبة tml_renderers للغة APL. كلمات عربية للغة APL تلف حزمة tml_renderers.",
+  "entry": "tml_renderers_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tml-renderers"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tml_renderers"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tml_renderers"
+}
