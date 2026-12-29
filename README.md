@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة tml_renderers للغة APL
 
 مكتبة tml_renderers للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tml_renderers`.
